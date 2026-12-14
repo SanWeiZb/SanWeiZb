@@ -21,7 +21,7 @@
 <br>
 
 - **在玩** — CS2、PUBG、Minecraft
-- **在做** — 一个手写的个人主页，零依赖、零构建，偶尔加首歌
+- **在做** — 一个由 AI 编写、零依赖的个人主页，偶尔加首歌
 - **在听** — [深夜电台](https://sanweizb.github.io/#music)
 
 </details>
@@ -31,5 +31,5 @@
 <div align="center">
   <a href="https://sanweizb.github.io"><b>sanweizb.github.io</b></a>
   &nbsp;·&nbsp;
-  <sub>手写 HTML / CSS / JS · 托管于 GitHub Pages</sub>
+  <sub>由 AI 编写 · HTML / CSS / JS · 托管于 GitHub Pages</sub>
 </div>
